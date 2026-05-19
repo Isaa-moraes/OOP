@@ -1,0 +1,228 @@
+:root {
+    --bg: #fff0f3;                
+    --card-bg: #ffffff;           
+    --text: #4a373a;              
+    --text-secondary: #8a7075;    
+    
+    --primary: #ffb3c1;           
+    --primary-hover: #ff85a1;     
+    --camera-active: #ff7675;     
+    --success: #a8e6cf;           
+    --success-hover: #81c784;     
+    --danger: #ffccd5;
+    --danger-hover: #ffb3c1;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0; 
+    padding: 40px 20px;
+}
+
+.container { 
+    max-width: 800px; 
+    margin: 0 auto; 
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #ff758f;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin: 0;
+}
+
+.form-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(255, 179, 193, 0.2); 
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.row { 
+    display: flex; 
+    gap: 12px; 
+}
+
+.row input {
+    flex: 1;
+    min-width: 0;
+}
+
+input {
+    padding: 14px;
+    border: 2px solid #ffe5ec;
+    border-radius: 12px;
+    outline: none;
+    font-size: 0.95rem;
+    color: var(--text);
+    background-color: #fffbfb;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+input:focus {
+    border-color: var(--primary);
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(255, 179, 193, 0.4);
+}
+
+.video-box {
+    display: flex;
+    justify-content: center;
+}
+
+video, canvas {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 14px;
+    background: #2f3640;
+    border: 3px solid #ffe5ec;
+}
+
+.hidden {
+    display: none !important;
+}
+
+button {
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+button:hover { 
+    transform: translateY(-1px); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+#btn-adicionar {
+    background: var(--primary);
+    color: #ffffff;
+    padding: 16px;
+    width: 100%;
+    font-size: 1.05rem;
+    margin-top: 5px;
+}
+
+#btn-adicionar:hover { 
+    background: var(--primary-hover); 
+}
+
+.btn-verde {
+    background: var(--success);
+    color: #3b7a57; 
+    padding: 0 20px;
+    font-size: 0.88rem;
+    white-space: nowrap;
+    height: 49px; 
+}
+
+.btn-verde:hover { 
+    background: var(--success-hover); 
+}
+
+.btn-cinza {
+    background: #f0e6ef;
+    color: #865c87;
+    padding: 0 20px;
+    font-size: 0.88rem;
+    white-space: nowrap;
+    height: 49px;
+}
+
+.btn-cinza:hover { 
+    background: #e4d0e6; 
+}
+
+.btn-excluir {
+    background: var(--danger);
+    color: #a33b4c;
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    border-radius: 8px;
+}
+
+.btn-excluir:hover {
+    background: var(--danger-hover);
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.card-foto {
+    background: var(--card-bg);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+    border: 1px solid #ffe5ec;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-foto:hover { 
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(255, 179, 193, 0.25);
+}
+
+.card-foto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-info { 
+    padding: 16px; 
+}
+
+.card-info h3 { 
+    margin: 0 0 6px 0; 
+    font-size: 1.15rem;
+    color: var(--text);
+}
+
+.card-info p { 
+    color: var(--text-secondary); 
+    font-size: 0.85rem; 
+    margin: 0 0 12px 0; 
+}
+
+.card-footer {
+    border-top: 1px solid #fff0f3;
+    padding-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #ff758f;
+    font-weight: 600;
+}
